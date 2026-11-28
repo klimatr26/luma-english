@@ -6,7 +6,7 @@
     <Title>Luma English</Title>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <IsAotCompatible>true</IsAotCompatible>
-    <Version>1.1.2</Version>
+    <Version>1.1.3</Version>
     <Description>Curso A1 con evaluación local de Writing</Description>
   </PropertyGroup>
   <ItemGroup>

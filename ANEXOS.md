@@ -1,13 +1,15 @@
 # Mapa para los anexos del trabajo de titulación
 
-Las rutas son relativas al repositorio. Para citar una versión estable, abrir
-este archivo desde la etiqueta `v1.1.2-thesis-r1`, y conservar esa etiqueta o el SHA
-completo al copiar enlaces de GitHub. Las fechas de los informes permiten separar
-resultados históricos de correcciones posteriores.
+Conserva la etiqueta o el SHA completo al copiar enlaces de GitHub. La
+[entrega original](https://github.com/klimatr26/luma-english/tree/v1.1.2-thesis-r1)
+identifica los paquetes y las pruebas de 1.1.2 citados en la tesis. La revisión
+[v1.1.3-thesis-r1](https://github.com/klimatr26/luma-english/tree/v1.1.3-thesis-r1)
+incluye el parche CSV y la comprobación posterior de similitud.
 
 | Elemento | Fuente |
 |---|---|
 | Aplicación final e instrucciones | [README de Luma English](SLM_A1A2/course_app/README.md) |
+| Corrección CSV y paquetes 1.1.3 | [Exportación y pruebas](SLM_A1A2/course_app/docs/CSV_EXPORT_20261128.md) |
 | Curso y preguntas | [Recursos del núcleo](SLM_A1A2/course_app/Course.Core/Assets) |
 | Interfaz adaptable | [Course.UI](SLM_A1A2/course_app/Course.UI) |
 | Hosts Windows / Android | [Windows](SLM_A1A2/course_app/Course.Desktop) / [Android](SLM_A1A2/course_app/Course.Android) |
@@ -23,6 +25,7 @@ resultados históricos de correcciones posteriores.
 | Desarrollo de 120 casos | [Validación](SLM_A1A2/benchmark_120_validation.md) / [Resultados](SLM_A1A2/documentation/results_phase2.md) |
 | Revisión del investigador | [Resultados aclarados](SLM_A1A2/documentation/human_review_results_clarified_20261109.md) |
 | Comparación de 200 preguntas | [Protocolo](SLM_A1A2/documentation/finalists_200_protocol_20261117.md) / [Resultados](SLM_A1A2/documentation/finalists_200_results_20261117.md) |
+| Similitud del banco final con umbrales de desarrollo | [Método y salida](SLM_A1A2/benchmark_200/similarity_development_thresholds.md) |
 | Portátil y descarga parcial CPU/GPU | [Integración](SLM_A1A2/documentation/laptop_results_integration_20261118.md) |
 | Procedencia y licencias | [Avisos](SLM_A1A2/course_app/THIRD_PARTY_NOTICES.md) / [Manifiestos](SLM_A1A2/manifests) |
 

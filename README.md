@@ -10,10 +10,11 @@ guarda el progreso en SQLite y compara CPU/Vulkan antes de elegir aceleración.
 - [Aplicación final: uso, arquitectura, modelos y compilación](SLM_A1A2/course_app/README.md).
 - [Anexos: mapa de fuentes, pruebas y resultados](ANEXOS.md).
 - [Documentación experimental](SLM_A1A2/documentation/README.md).
-- [Paquetes verificados de Windows y Android](https://github.com/klimatr26/luma-english/releases/tag/v1.1.2-thesis-r1).
+- [Luma English 1.1.3 para Windows y Android](https://github.com/klimatr26/luma-english/releases/tag/v1.1.3-thesis-r1).
 
-La entrega de referencia es **1.1.2**. Los paquetes contienen el runtime; los
-pesos GGUF se descargan o importan desde la aplicación y se verifican por SHA-256.
+La versión **1.1.3** incorpora la [corrección del exportador CSV](SLM_A1A2/course_app/docs/CSV_EXPORT_20261128.md).
+Los paquetes contienen el runtime. La aplicación descarga o importa los pesos
+GGUF y los verifica por SHA-256.
 El curso funciona sin conexión y, una vez preparado el modelo, también su evaluación.
 Los informes distinguen pruebas sintéticas, mediciones reales y revisión humana.
 La salida del modelo no constituye una certificación de exactitud lingüística.
@@ -36,10 +37,11 @@ general al código propio del proyecto.
 
 ## Referencias en el trabajo escrito
 
-Utiliza la etiqueta **`v1.1.2-thesis-r1`** o el SHA completo de un commit para fijar
-la versión citada. `CITATION.cff` proporciona los datos básicos de cita y
-`ANEXOS.md` muestra enlaces directos a los elementos del proyecto. El repositorio
-es privado: los lectores necesitan acceso concedido por su propietario.
+`CITATION.cff` identifica la versión de software **`v1.1.3-thesis-r1`**.
+Las mediciones de la entrega original corresponden a **`v1.1.2-thesis-r1`**.
+Fija la etiqueta o el SHA del material consultado. `ANEXOS.md` enlaza los
+artefactos de ambas revisiones. El repositorio de GitHub se publicó
+inicialmente como privado y ahora tiene acceso público.
 
 La copia de publicación tiene un historial independiente del repositorio de
 trabajo. `PUBLICATION_MANIFEST.json` registra el commit local de procedencia y

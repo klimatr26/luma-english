@@ -51,7 +51,7 @@ def main():
     for name, data in entries:
         p = out / name; p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(data)
         records.append({'path': name, 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()})
-    manifest = {'purpose': 'PRIVATE_THESIS_REPOSITORY_SOURCE_EXPORT', 'source_commit': source,
+    manifest = {'purpose': 'THESIS_REPOSITORY_SOURCE_EXPORT', 'source_commit': source,
                 'history': 'Independent publication history; original local Git history was not exported.',
                 'excluded': sorted(skipped), 'files': records}
     (out / 'PUBLICATION_MANIFEST.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

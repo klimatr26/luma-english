@@ -1,0 +1,53 @@
+{
+  "version": "1.1.3",
+  "tag": "v1.1.3-thesis-r1",
+  "date": "2026-11-28",
+  "csv_patch_local_commit": "65fd72fea36d9a487d303d05546d83bc1cc6a8b1",
+  "android_application_id": "org.kevinlima.writinglab",
+  "android_version_code": 100103,
+  "tests": {
+    "shared_runtime": {
+      "passed": 48,
+      "total": 48
+    },
+    "course_core": {
+      "passed": 39,
+      "total": 39
+    },
+    "avalonia_headless": {
+      "passed": 20,
+      "total": 20
+    },
+    "csv_regression": {
+      "id": "D08-csv-escapes-leading-control-characters",
+      "passed": true,
+      "error": null
+    },
+    "scope": "Synthetic tests without model inference. No new physical-device session was measured."
+  },
+  "packages": [
+    {
+      "filename": "LumaEnglish-Windows-x64-1.1.3.zip",
+      "platform": "windows-x64",
+      "bytes": 97146527,
+      "sha256": "24771faf5c9109d87ca11b4317f869adc4ed41778de8e3af4e7ad20e241ea548",
+      "manifest_files": 254
+    },
+    {
+      "filename": "LumaEnglish-Android-android-arm64-1.1.3.apk",
+      "platform": "android-arm64",
+      "bytes": 105002746,
+      "sha256": "2f95dce66dd06ad33fd6673df256e564d547a704f5bb2c977c86124842ad4208",
+      "abi": "arm64-v8a",
+      "signing_certificate_sha256": "53be4be7642bf02d09439c1bd990f4dd4fc3bacba6804e06d8d9195085851f00"
+    },
+    {
+      "filename": "LumaEnglish-Android-android-x64-1.1.3.apk",
+      "platform": "android-x64",
+      "bytes": 84491427,
+      "sha256": "3c7df96a248137eb3a16484bcfcc699a4f570db5518d07c37991a197a96111cc",
+      "abi": "x86_64",
+      "signing_certificate_sha256": "53be4be7642bf02d09439c1bd990f4dd4fc3bacba6804e06d8d9195085851f00"
+    }
+  ]
+}

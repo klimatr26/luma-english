@@ -1,6 +1,6 @@
 {
-  "purpose": "PRIVATE_THESIS_REPOSITORY_SOURCE_EXPORT",
-  "source_commit": "a9489e032a2c007650447c90b210625349468fe9",
+  "purpose": "THESIS_REPOSITORY_SOURCE_EXPORT",
+  "source_commit": "a630fae56a87fd4c2146e29dd4802b2f3fdd2994",
   "history": "Independent publication history; original local Git history was not exported.",
   "excluded": [
     "PROJECT_CONTEXT_TITULACION_SLM_A1A2.md",
@@ -23,18 +23,18 @@
     },
     {
       "path": "ANEXOS.md",
-      "bytes": 2956,
-      "sha256": "a5f0b4604b28466a59c03060def2605cfa0f0889a990c5f7af61263982bc62d2"
+      "bytes": 3298,
+      "sha256": "0291983404528a4cdf7ceaa91fbd7ed0e873c205f353cea54096dc3a675e8c28"
     },
     {
       "path": "CITATION.cff",
       "bytes": 477,
-      "sha256": "5f25712ec934f9ca899f0c7b9a50c8555cbe2d1031110d9fc76c2764390b8614"
+      "sha256": "e749065e4b6dd4d9fec89b4bd3390da2675d2e834f99c5fa7c4c3b94fe4834c9"
     },
     {
       "path": "README.md",
-      "bytes": 2984,
-      "sha256": "5a918ecdea14e078326d97e42847dc801f1c49761386607ae230db3df7eb4d4a"
+      "bytes": 3090,
+      "sha256": "24244083e75454df760643b0b28f2a5a57565c4399504176a506584bad5ef405"
     },
     {
       "path": "SLM_A1A2/PHASE2_HANDOFF_20261011.md",
@@ -842,6 +842,21 @@
       "sha256": "7aa83e940c3a1ccbe54fef16cb2a7507489d6a2de2786f001953d682dd30d5fe"
     },
     {
+      "path": "SLM_A1A2/benchmark_200/recheck_similarity.py",
+      "bytes": 2548,
+      "sha256": "a3f861c8e254d9f3f0771fa055b4025c07eb64e46da3e1d4a004216d9ad147d1"
+    },
+    {
+      "path": "SLM_A1A2/benchmark_200/similarity_development_thresholds.json",
+      "bytes": 1006,
+      "sha256": "b5d729b43f0be1b24c8162463908419b61d85e8b5f70f3deac832710596cd392"
+    },
+    {
+      "path": "SLM_A1A2/benchmark_200/similarity_development_thresholds.md",
+      "bytes": 1508,
+      "sha256": "38ed95fca73e035c592e10972625fd3c22c1f24c5142c89e41a6cf0f8e29e17f"
+    },
+    {
       "path": "SLM_A1A2/benchmark_200/validation.json",
       "bytes": 506,
       "sha256": "854a252124d0bcf906509a72d15a96d308134b20732624ea168d62e5f3895a6e"
@@ -1009,7 +1024,7 @@
     {
       "path": "SLM_A1A2/course_app/Course.Android/Course.Android.csproj",
       "bytes": 2580,
-      "sha256": "1c18f46ae5b2ddd01b8125b9cc255d88318d165c4816bf70ad28ca86f6076689"
+      "sha256": "f82a2572aca572461c8902fe9536406e34855671f638e334b25ebd47af7f14e1"
     },
     {
       "path": "SLM_A1A2/course_app/Course.Android/CourseVerificationActivity.cs",
@@ -1068,8 +1083,8 @@
     },
     {
       "path": "SLM_A1A2/course_app/Course.Core/CourseStore.cs",
-      "bytes": 17768,
-      "sha256": "6ce5f487ca3f8890de61fd7956a8bc7abd17288c3669270588f7d15226122da3"
+      "bytes": 17827,
+      "sha256": "921ea78f0e85c3c57d26e84607c004dc317283db65242e457731f953157b4ac9"
     },
     {
       "path": "SLM_A1A2/course_app/Course.Core/ModelAdvisor.cs",
@@ -1094,7 +1109,7 @@
     {
       "path": "SLM_A1A2/course_app/Course.Desktop/Course.Desktop.csproj",
       "bytes": 1154,
-      "sha256": "893a7fde3bc1fbcdf26752eaa73aef1b2110e3e8cc68e2f12f4bc264555af39c"
+      "sha256": "c7a96ced222bf50e4d7ca3ae070c54c21efedf720a27d9f78bf848b6f6bf3eb8"
     },
     {
       "path": "SLM_A1A2/course_app/Course.Desktop/Program.cs",
@@ -1143,8 +1158,8 @@
     },
     {
       "path": "SLM_A1A2/course_app/Course.Tests/Program.cs",
-      "bytes": 17862,
-      "sha256": "68c8b158750095bb3e2b3d7396c00ba3f2fd91541cb090f0fd51f8042ea2d8bc"
+      "bytes": 18967,
+      "sha256": "75f14995922d37eed707833bddf44491cf24fb3319b2db042a9c4761bc5a053d"
     },
     {
       "path": "SLM_A1A2/course_app/Course.Tests/packages.lock.json",
@@ -1213,8 +1228,8 @@
     },
     {
       "path": "SLM_A1A2/course_app/README.md",
-      "bytes": 10704,
-      "sha256": "616a8576110ac9cf8a858cd47dcc1225edd7c49ad0f59b499ce7d9c3d7d58f07"
+      "bytes": 10838,
+      "sha256": "9e2dacc66b902dfbe536db4ab7f28a013a5ebe8204eda1443fbfc02521522eae"
     },
     {
       "path": "SLM_A1A2/course_app/THIRD_PARTY_NOTICES.md",
@@ -1230,6 +1245,11 @@
       "path": "SLM_A1A2/course_app/docs/ANDROID_VALIDATION_20261120.md",
       "bytes": 14171,
       "sha256": "de83260c0552f962cf779d3fba38805a59c067cf5db39a11e495477f9d530d08"
+    },
+    {
+      "path": "SLM_A1A2/course_app/docs/CSV_EXPORT_20261128.md",
+      "bytes": 1562,
+      "sha256": "6c29902397e691e13ae207a20538b481c80afacb106e2837eab17a22c839b94f"
     },
     {
       "path": "SLM_A1A2/course_app/docs/F3_ANDROID13_VALIDATION_20261120.md",
@@ -1345,6 +1365,11 @@
       "path": "SLM_A1A2/course_app/docs/evidence/android-20261120/writing-result-restored.png",
       "bytes": 217761,
       "sha256": "6bcf9cdeb907fe428ca687189829932c961fd1e430cd39c1a6eb6bb8bac66a27"
+    },
+    {
+      "path": "SLM_A1A2/course_app/docs/evidence/csv-export-20261128/release-verification.json",
+      "bytes": 1651,
+      "sha256": "08c94a613d57b8c4e97db7875321d1796501b4c396f811144be41c00493dd13c"
     },
     {
       "path": "SLM_A1A2/course_app/docs/evidence/f3-android13-20261120/device-and-packages.json",
@@ -2710,6 +2735,11 @@
       "path": "SLM_A1A2/documentation/finalists_200_results_20261117.md",
       "bytes": 11642,
       "sha256": "985082ca014d9beaa1b4ba3a6340075101a67a257cb0f3d28f1dca0d900d429d"
+    },
+    {
+      "path": "SLM_A1A2/documentation/github_publication_20261121.json",
+      "bytes": 1762,
+      "sha256": "3544510ac68ae99bdaaf5491e69ba2361b953d179cb7f6597c4a085bec375fe8"
     },
     {
       "path": "SLM_A1A2/documentation/historical_phase1_results.md",
@@ -4258,8 +4288,8 @@
     },
     {
       "path": "SLM_A1A2/scripts/prepare_github_publication.py",
-      "bytes": 3269,
-      "sha256": "f2aecf8821dadef5b2284452b794a949b3eeff3ae0355a90a0f3aaaaf1f589ca"
+      "bytes": 3261,
+      "sha256": "b5a010445f109cf5aa0e6cb9dcdf4f41c270fcb68210f841b8923fe05010fe73"
     },
     {
       "path": "SLM_A1A2/scripts/prepare_human_review_v2.py",
@@ -4423,8 +4453,8 @@
     },
     {
       "path": "VERSION_CONTROL.md",
-      "bytes": 2789,
-      "sha256": "615351d0f738412d73a6ed023a04f633c863a57ac801f866e6139310c0982845"
+      "bytes": 3997,
+      "sha256": "c71a3de6c4921c0d9dd23d581e06060b3fe3398d6acd675ff62aba143396c7b1"
     },
     {
       "path": "setup_slm_lab_windows.py",

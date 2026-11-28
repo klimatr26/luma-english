@@ -1,0 +1,39 @@
+{
+  "benchmarks": {
+    "benchmark_finalists_200_v1.json": {
+      "cases": 200,
+      "sha256": "ecfe10cf6942788bfa059379e0461ab9e6291a00b5ef330bc806d94cb21dc125"
+    },
+    "benchmark_development_120_v1.json": {
+      "cases": 120,
+      "sha256": "07308427c02adcc056a8964d3e4da41615db4b7fc0101870e277097de46d59f9"
+    },
+    "benchmark_smoke_test_v2.json": {
+      "cases": 40,
+      "sha256": "a271c2ee84839aff21cd923a9ec7d22450c34b4003cace8233b0a128f8edbfe9"
+    }
+  },
+  "thresholds": {
+    "sequence_matcher": 0.6,
+    "trigram_jaccard": 0.3,
+    "trigram_containment": 0.55
+  },
+  "internal": {
+    "pairs": 19900,
+    "flagged": 0,
+    "maxima": {
+      "sequence_matcher": 0.5231788079470199,
+      "trigram_jaccard": 0.09615384615384616,
+      "trigram_containment": 0.17857142857142858
+    }
+  },
+  "previous_160": {
+    "pairs": 32000,
+    "flagged": 0,
+    "maxima": {
+      "sequence_matcher": 0.5070422535211268,
+      "trigram_jaccard": 0.06,
+      "trigram_containment": 0.12
+    }
+  }
+}

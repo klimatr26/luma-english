@@ -67,6 +67,22 @@ var checks = new List<(string Id, Func<Task> Check)>
         using (var zip = new ZipArchive(backup, ZipArchiveMode.Update, true)) { zip.GetEntry("course.db")!.Delete(); using var stream = zip.CreateEntry("course.db").Open(); stream.Write("invalid"u8); }
         backup.Position = 0; await Throws<InvalidDataException>(() => f.Store.RestoreAsync(backup)); Require((await f.Store.SnapshotAsync()).Drafts["u01-writing-01"] == "keep");
     }),
+    ("D08-csv-escapes-leading-control-characters", async () =>
+    {
+        await using var f = new Fixture();
+        await f.Store.StartWritingAsync("tab", "u01-writing-01", false, "\tText, with \"quotes\"");
+        await f.Store.StartWritingAsync("cr", "u01-writing-01", false, "\rLine one");
+        await f.Store.StartWritingAsync("lf", "u01-writing-01", false, "\nLine two");
+        await f.Store.StartWritingAsync("plain", "u01-writing-01", false, "Ordinary text");
+        using var output = new MemoryStream();
+        await f.Store.ExportCsvAsync(output);
+        var csv = System.Text.Encoding.UTF8.GetString(output.ToArray());
+        Require(csv.Contains(",\"'\tText, with \"\"quotes\"\"\"", StringComparison.Ordinal));
+        Require(csv.Contains(",\"'\rLine one\"", StringComparison.Ordinal));
+        Require(csv.Contains(",\"'\nLine two\"", StringComparison.Ordinal));
+        Require(csv.Contains(",\"Ordinary text\"", StringComparison.Ordinal));
+        Require((await f.Store.SnapshotAsync()).History.Single(h => h.Id == "cr").StudentText == "\rLine one");
+    }),
     ("W01-usable-feedback-completes-writing", async () =>
     {
         await using var f = new Fixture(); await f.PrepareAsync(); var s = await new WritingPracticeService(f.Store, f.Runtime).EvaluateAsync(content.Activity("u01-writing-01").ToExercise(), "I am a student.", false, 1, null, CancellationToken.None);

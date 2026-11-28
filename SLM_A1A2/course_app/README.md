@@ -16,12 +16,14 @@ con pantalla apagada y los ajustes pendientes de la selección automática.
 La [actualización 1.1.2](docs/RUNTIME_MEMORY_TUNING_20261121.md) aplica plazos
 adaptativos, caché de fallos, protección de primer plano y una propuesta de modelo
 con reservas separadas de memoria total y memoria disponible.
+La [versión 1.1.3](docs/CSV_EXPORT_20261128.md) protege también las celdas CSV
+que comienzan con un tabulador o un salto de línea.
 
 ## Usar en Windows
 
-Abre **LumaEnglish.exe** dentro de `artifacts/windows-1.1.2/`. Conserva la carpeta
+Abre **LumaEnglish.exe** dentro de `artifacts/windows-1.1.3/`. Conserva la carpeta
 completa: incluye .NET y los archivos nativos. También se genera
-`artifacts/LumaEnglish-Windows-x64-1.1.2.zip`, que puedes copiar y descomprimir en
+`artifacts/LumaEnglish-Windows-x64-1.1.3.zip`, que puedes copiar y descomprimir en
 otro Windows x64. No necesitas instalar .NET. Los pesos se preparan por separado.
 
 1. Explora una unidad y su lección. Puedes empezar por cualquiera.
@@ -41,7 +43,7 @@ la respuesta. Un fallo de formato o un fallo técnico se presenta como advertenc
 
 ## Usar en Android
 
-Instala `artifacts/LumaEnglish-Android-android-arm64-1.1.2.apk` en un teléfono
+Instala `artifacts/LumaEnglish-Android-android-arm64-1.1.3.apk` en un teléfono
 ARM64 con Android 8 o posterior. Es una distribución directa para este proyecto,
 firmada con la misma clave local de desarrollo que Writing Lab 0.1.6; no es un
 paquete de tienda. Actualiza la aplicación existente, sin desinstalarla.

@@ -176,7 +176,12 @@ public sealed class CourseStore : IProgressStore, IDisposable
     public async Task ExportCsvAsync(Stream target)
     {
         var snapshot = await SnapshotAsync().ConfigureAwait(false);
-        static string Cell(string text) => "\"" + (text.StartsWith('=') || text.StartsWith('+') || text.StartsWith('-') || text.StartsWith('@') ? "'" : "") + text.Replace("\"", "\"\"") + "\"";
+        static string Cell(string text)
+        {
+            if (text.Length > 0 && text[0] is '=' or '+' or '-' or '@' or '\t' or '\r' or '\n')
+                text = "'" + text;
+            return "\"" + text.Replace("\"", "\"\"") + "\"";
+        }
         var csv = new StringBuilder("id,activity_id,kind,date_utc,status,is_correct,student_text\r\n");
         foreach (var h in snapshot.History) csv.AppendLine(string.Join(',', new[] { h.Id, h.ActivityId, h.Kind, h.DateUtc.ToString("O"), h.Status, h.IsCorrect?.ToString() ?? "", h.StudentText }.Select(Cell)));
         await target.WriteAsync(new UTF8Encoding(true).GetBytes(csv.ToString())).ConfigureAwait(false);

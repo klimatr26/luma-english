@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/klimatr26/luma-english",
+  "private": true,
+  "source_commit": "a9489e032a2c007650447c90b210625349468fe9",
+  "publication_commit": "eb3c650e1827c3d91d67b02145c6c3b8ed0a4da4",
+  "release_url": "https://github.com/klimatr26/luma-english/releases/tag/v1.1.2-thesis-r1",
+  "assets": [
+    {
+      "name": "LumaEnglish-Windows-x64-1.1.2.zip",
+      "bytes": 97146447,
+      "sha256": "c937c64e48a55f7ae363f5c6c5d086e6f4dc9c9c3b53e7189da1180ca41100ef",
+      "url": "https://github.com/klimatr26/luma-english/releases/download/v1.1.2-thesis-r1/LumaEnglish-Windows-x64-1.1.2.zip"
+    },
+    {
+      "name": "LumaEnglish-Android-android-arm64-1.1.2.apk",
+      "bytes": 105002746,
+      "sha256": "87bfd8321243ade59e65583e4e2a7a2775a11c15e26bbf4e089b581078c7fb11",
+      "url": "https://github.com/klimatr26/luma-english/releases/download/v1.1.2-thesis-r1/LumaEnglish-Android-android-arm64-1.1.2.apk"
+    },
+    {
+      "name": "LumaEnglish-Android-android-x64-1.1.2.apk",
+      "bytes": 84491427,
+      "sha256": "335fb34f81d2dd8c699a3450796ed5d9188f212924cbf8766180661f4660889f",
+      "url": "https://github.com/klimatr26/luma-english/releases/download/v1.1.2-thesis-r1/LumaEnglish-Android-android-x64-1.1.2.apk"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 321,
+      "sha256": "379ee49a1d1c094cb62840020cde63784d602a92fc3fd8f7523424cb281d79f3",
+      "url": "https://github.com/klimatr26/luma-english/releases/download/v1.1.2-thesis-r1/SHA256SUMS.txt"
+    }
+  ],
+  "tag": "v1.1.2-thesis-r1",
+  "author": "Kevin Lima Blanco",
+  "remote_verification": {
+    "private": true,
+    "author_citation_verified": true,
+    "manifest_byte_identical": true,
+    "release_assets": 4
+  }
+}

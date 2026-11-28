@@ -5,8 +5,8 @@
     <ApplicationTitle>Luma English</ApplicationTitle>
     <!-- Same identity and signing key as Writing Lab: updates preserve downloaded models. -->
     <ApplicationId>org.kevinlima.writinglab</ApplicationId>
-    <ApplicationVersion>100102</ApplicationVersion>
-    <ApplicationDisplayVersion>1.1.2</ApplicationDisplayVersion>
+    <ApplicationVersion>100103</ApplicationVersion>
+    <ApplicationDisplayVersion>1.1.3</ApplicationDisplayVersion>
     <SupportedOSPlatformVersion>26.0</SupportedOSPlatformVersion>
     <AndroidTargetSdkVersion>37</AndroidTargetSdkVersion>
     <RuntimeIdentifiers Condition="'$(RuntimeIdentifier)' == ''">android-arm64;android-x64</RuntimeIdentifiers>

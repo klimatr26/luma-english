@@ -1,6 +1,27 @@
 # Control de cambios local
 
-Este proyecto utiliza Git local, sin remoto configurado ni publicación de datos.
+## Historial de publicación en GitHub
+
+Por autorización del propietario se publicó una copia separada en
+https://github.com/klimatr26/luma-english. La referencia documental es
+`v1.1.2-thesis-r1`, con autor **Kevin Lima Blanco**. El historial de trabajo
+original continúa local, sin remoto, y no se reescribió.
+
+La copia con remoto está en
+`SLM_A1A2/course_app/artifacts/github-publication-20261121/repository`.
+`prepare_github_publication.py` exporta únicamente una revisión confirmada a una
+carpeta nueva y registra sus hashes; excluye los documentos personales,
+configuración de agentes y respaldos originales. Para futuras entregas se debe
+generar y revisar otra exportación antes de actualizar esa copia de publicación.
+
+El [registro de publicación](SLM_A1A2/documentation/github_publication_20261121.json)
+conserva URLs, commits, hashes de paquetes y comprobación de privacidad.
+La portada y `ANEXOS.md` del repositorio publicado permiten citar fuentes y
+evidencias desde el documento escrito. La copia de GitHub pasó a pública tras
+la salida inicial. La revisión `v1.1.3-thesis-r1` incorpora el parche del CSV y
+la auditoría posterior de similitud. La etiqueta original conserva la entrega 1.1.2.
+
+El repositorio de trabajo mantiene Git local sin remoto configurado.
 La primera revisión conserva los borradores recibidos y los artefactos pequeños
 de la fase de 40 casos; no equivale a aprobar el benchmark de 120.
 
